@@ -1,6 +1,6 @@
 # k-verify-model
 
-K0872 · 显式状态枚举 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0872 · 显式状态枚举 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 有界显式状态空间枚举器，在模 N 环转移图上执行 BFS 可达性探索，验证状态上限（队列清空才算通过）与全局安全不变量。
 
@@ -11,7 +11,7 @@ K0872 · 显式状态枚举 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_model;`：
 
 ```sh
-k add kense-labs/k-verify-model --version "^0.1.0"
+k add kense-labs/k-verify-model --version "^0.1.1"
 k lock
 k audit
 ```
