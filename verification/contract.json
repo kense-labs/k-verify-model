@@ -1,0 +1,8 @@
+{
+  "scope": "有界显式状态空间枚举器，在模 N 环转移图上执行 BFS 可达性探索，验证状态上限（队列清空才算通过）与全局安全不变量。",
+  "domain": "模数、步进增量、状态上限与安全阈共 36 组显式模型检查。",
+  "mutant": [
+    "        if visited >= max_states && !core::bit_set(seen, nxt) {",
+    "        if visited > max_states + 10 && !core::bit_set(seen, nxt) {"
+  ]
+}
