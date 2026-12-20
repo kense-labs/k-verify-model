@@ -1,7 +1,7 @@
 namespace verify_model;
 
 import std;
-import .internal.core;
+import .internal.verify_model_core;
 
 struct ModelReport {
     ok:             bool = false,
@@ -31,10 +31,10 @@ fn enumerate_states(modulus: i64, step: i64, max_states: i64, safe_max: i64) -> 
     }
     for _ in 0..modulus {
         let nxt = (cur + step) % modulus;
-        if visited >= max_states && !core::bit_set(seen, nxt) {
+        if visited >= max_states && !verify_model_core::bit_set(seen, nxt) {
             return ModelReport { ok: false, rc: 2, states_visited: visited, invariant_ok: false };
         }
-        if core::bit_set(seen, nxt) { break; }
+        if verify_model_core::bit_set(seen, nxt) { break; }
         seen = seen | (1 << nxt);
         visited += 1;
         cur = nxt;

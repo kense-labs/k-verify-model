@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_model_core;
 
 import std;
 
