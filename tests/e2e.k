@@ -12,5 +12,9 @@ fn main() {
 
     let bad_inv = verify_model::enumerate_states(6, 2, 6, 3); // reaches 4 > 3
     assert(!bad_inv.ok && bad_inv.rc == 3);
+    assert(verify_model::model_diagnostic(3) == "safety_invariant_violated");
+    assert(verify_model::model_diagnostic(99) == "unknown_error");
+    let e1 = verify_model::enumerate_states(0, 1, 4, 4);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }

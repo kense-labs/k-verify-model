@@ -1,6 +1,6 @@
 package {
     name = "verify_model"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0872 K 显式状态枚举 (开发与运维 / 形式化与质量)"

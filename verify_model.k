@@ -26,9 +26,6 @@ fn enumerate_states(modulus: i64, step: i64, max_states: i64, safe_max: i64) -> 
     var seen:    i64 = 1; // state 0 visited
     var visited: i64 = 1;
     var cur:     i64 = 0;
-    if cur > safe_max {
-        return ModelReport { ok: false, rc: 3, states_visited: 1, invariant_ok: false };
-    }
     for _ in 0..modulus {
         let nxt = (cur + step) % modulus;
         if visited >= max_states && !verify_model_core::bit_set(seen, nxt) {
